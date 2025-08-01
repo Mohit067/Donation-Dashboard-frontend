@@ -6,7 +6,7 @@ const InternDashboard = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    axios.get('http://localhost:5000/api/dashboard')
+    axios.get('https://donation-dashboard-backend-1.onrender.com/api/dashboard')
       .then((res) => setInternData(res.data))
       .catch((err) => {
         console.error(err);

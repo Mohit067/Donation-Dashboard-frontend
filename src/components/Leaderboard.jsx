@@ -7,7 +7,7 @@ const Leaderboard = () => {
   const [error, setError] = useState(null);
 
   useEffect(() => {
-    axios.get('http://localhost:5000/api/leaderboard')
+    axios.get('https://donation-dashboard-backend-1.onrender.com/api/leaderboard')
       .then((res) => setLeaderboard(res.data))
       .catch((err) => {
         console.error(err);
